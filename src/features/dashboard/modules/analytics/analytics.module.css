@@ -1,0 +1,19 @@
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.horizontal-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.horizontal-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 380px) {
+  .aov-value {
+    font-size: 1.125rem;
+  }
+}

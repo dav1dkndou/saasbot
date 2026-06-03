@@ -1,0 +1,116 @@
+/* Analytics Page Responsive Styles */
+
+/* Touch target untuk mobile */
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Smooth scrolling untuk horizontal scroll */
+.horizontal-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.horizontal-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom breakpoint untuk AOV card */
+@media (max-width: 380px) {
+  .aov-value {
+    font-size: 1.125rem; /* Smaller pada layar sangat kecil */
+  }
+}
+
+/* Improved animation for mobile */
+@media (max-width: 640px) {
+  .chart-bar {
+    transition: width 0.5s ease-out;
+  }
+  
+  .activity-item {
+    transition: background-color 0.2s ease;
+  }
+}
+
+/* Better text wrapping untuk mobile */
+.mobile-text-wrap {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+/* Compact spacing untuk mobile */
+@media (max-width: 640px) {
+  .compact-spacing {
+    gap: 0.5rem;
+  }
+  
+  .compact-padding {
+    padding: 0.75rem;
+  }
+}
+
+/* Loading skeleton animation */
+@keyframes skeleton {
+  0% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0.4;
+  }
+}
+
+.skeleton {
+  animation: skeleton 1.5s ease-in-out infinite;
+}
+
+/* Custom scrollbar untuk desktop */
+@media (min-width: 1024px) {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(51, 65, 85, 0.3);
+    border-radius: 3px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(59, 130, 246, 0.3);
+    border-radius: 3px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(59, 130, 246, 0.5);
+  }
+}
+
+/* Focus states untuk accessibility */
+.focus-visible {
+  outline: 2px solid rgba(59, 130, 246, 0.5);
+  outline-offset: 2px;
+}
+
+/* Improved hover states untuk mobile */
+@media (hover: hover) {
+  .hover-effect:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+}
+
+/* Better contrast for mobile */
+@media (max-width: 640px) {
+  .mobile-contrast {
+    color: rgba(255, 255, 255, 0.9);
+  }
+  
+  .mobile-contrast-secondary {
+    color: rgba(255, 255, 255, 0.7);
+  }
+}
