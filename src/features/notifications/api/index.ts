@@ -1,0 +1,1 @@
+export { getNotifications } from './getNotifications';

@@ -1,0 +1,1 @@
+export { useNotificationsQuery } from './useNotificationsQuery';
