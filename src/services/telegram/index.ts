@@ -1,0 +1,22 @@
+export type {
+    TelegramParseMode,
+    TelegramChatId,
+    TelegramApiError,
+    TelegramApiSuccess,
+    TelegramOperationResult,
+    TelegramMessage,
+    TelegramDocument,
+    ProductDeliveryParams,
+    AccountDetail,
+    TopupNotificationParams,
+    WebhookUpdate,
+    TelegramIncomingMessage,
+    TelegramCallbackQuery,
+    TelegramFromUser,
+    TelegramChat,
+    BotInfo,
+    SendMessageResult,
+    TelegramWebhookInfo,
+    StoreBotJoin,
+} from './types'
+export { TelegramService, telegramService } from './telegram.service'
