@@ -1,0 +1,6 @@
+export { BrandingSettings } from './components/BrandingSettings'
+export { FooterSettings } from './components/FooterSettings'
+export { GeneralSettings } from './components/GeneralSettings'
+export { ImageUpload } from './components/ImageUpload'
+export { LandingPageSettings } from './components/LandingPageSettings'
+export { PaymentGatewaySettings } from './components/PaymentGatewaySettings'
