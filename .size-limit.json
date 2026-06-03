@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Dashboard Main Bundle (JS + CSS)",
+    "path": [
+      ".next/static/**/*.js"
+    ],
+    "limit": "180 KB",
+    "gzip": true
+  },
+  {
+    "name": "Vendor Chunks",
+    "path": [
+      ".next/static/chunks/pages/_app*.js"
+    ],
+    "limit": "150 KB",
+    "gzip": true
+  },
+  {
+    "name": "First Load JS",
+    "path": [
+      ".next/static/chunks/webpack*.js",
+      ".next/static/chunks/framework*.js",
+      ".next/static/chunks/main*.js",
+      ".next/static/chunks/polyfills*.js"
+    ],
+    "limit": "80 KB",
+    "gzip": true
+  }
+]
